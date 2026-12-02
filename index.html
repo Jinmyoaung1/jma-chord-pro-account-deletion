@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>JMA Guitar Songbook - Account Deletion</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      margin: 30px auto;
+      padding: 28px;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.1);
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #1d4ed8;
+      font-size: 26px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 19px;
+    }
+
+    p,
+    li {
+      line-height: 1.65;
+    }
+
+    label {
+      display: block;
+      margin-top: 16px;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 13px;
+      border: 0;
+      border-radius: 9px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .notice {
+      padding: 13px;
+      border-radius: 9px;
+      background: #eff6ff;
+      color: #1e40af;
+    }
+
+    .warning {
+      padding: 13px;
+      border-radius: 9px;
+      background: #fff7ed;
+      color: #9a3412;
+    }
+
+    .burmese {
+      margin-top: 35px;
+      padding-top: 22px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .small {
+      color: #64748b;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <h1>Request Account Deletion</h1>
+
+    <p>
+      Use this page to request deletion of your JMA Guitar Songbook account
+      and associated personal data.
+    </p>
+
+    <div class="notice">
+      Do not enter your Google or Facebook password. We will never ask for
+      your password.
+    </div>
+
+    <h2>What will be deleted?</h2>
+
+    <ul>
+      <li>Firebase Authentication account</li>
+      <li>User profile information</li>
+      <li>Uploaded songs associated with your account</li>
+      <li>Personal account data stored by the app</li>
+    </ul>
+
+    <h2>Before submitting</h2>
+
+    <p>
+      You must provide the email address used to sign in to the app.
+      We may contact you to verify account ownership before completing the
+      deletion request.
+    </p>
+
+    <div class="warning">
+      Some limited records may be retained for security, fraud prevention,
+      legal, or accounting purposes where required.
+    </div>
+
+    <form
+      action="mailto:smilefriend8@gmail.com"
+      method="post"
+      enctype="text/plain"
+    >
+      <label for="email">Account email</label>
+
+      <input
+        id="email"
+        name="Account email"
+        type="email"
+        required
+        placeholder="your-account@email.com"
+      />
+
+      <label for="provider">Sign-in provider</label>
+
+      <select
+        id="provider"
+        name="Sign-in provider"
+        required
+      >
+        <option value="">Select provider</option>
+        <option value="Google">Google</option>
+        <option value="Facebook">Facebook</option>
+      </select>
+
+      <label for="details">Additional information</label>
+
+      <textarea
+        id="details"
+        name="Additional information"
+        placeholder="Optional"
+      ></textarea>
+
+      <button type="submit">
+        Submit Account Deletion Request
+      </button>
+    </form>
+
+    <p class="small">
+      We aim to process valid deletion requests within 30 days.
+    </p>
+
+    <section class="burmese">
+      <h2>အကောင့်ဖျက်ရန် တောင်းဆိုခြင်း</h2>
+
+      <p>
+        JMA Guitar Songbook အကောင့်နှင့် ဆက်စပ်နေသော ကိုယ်ရေးအချက်အလက်များကို
+        ဖျက်ရန် အောက်ပါ form ကို ဖြည့်ပြီး တောင်းဆိုနိုင်ပါသည်။
+      </p>
+
+      <p>
+        Account ပိုင်ရှင်ဖြစ်ကြောင်း စစ်ဆေးရန် app တွင်အသုံးပြုထားသော email ကို
+        ထည့်ပေးရပါမည်။ Google သို့မဟုတ် Facebook password ကို မထည့်ပါနှင့်။
+      </p>
+
+      <p>
+        တောင်းဆိုချက်ကို စစ်ဆေးပြီးနောက် Authentication account၊ user profile၊
+        uploaded songs နှင့် ဆက်စပ်ကိုယ်ရေးအချက်အလက်များကို ဖျက်ပေးပါမည်။
+      </p>
+
+      <p>
+        လုံခြုံရေး၊ fraud ကာကွယ်ရေး၊ ဥပဒေ သို့မဟုတ် accounting လိုအပ်ချက်အတွက်
+        အချို့သော မှတ်တမ်းအနည်းငယ်ကို ဆက်လက်ထိန်းသိမ်းထားနိုင်ပါသည်။
+      </p>
+    </section>
+  </main>
+</body>
+</html>
